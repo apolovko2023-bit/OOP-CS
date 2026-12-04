@@ -1,3 +1,14 @@
+[![Manual workflow](https://github.com/apolovko2023-bit/OOP-CS/actions/workflows/manual.yml/badge.svg)](https://github.com/apolovko2023-bit/OOP-CS/actions/workflows/manual.yml)
+
+
+
+
+
+
+
+
+
+
 # 📘 Навчальний репозиторій з інформаційних технологій
 
 ## 📌 Призначення репозиторію
