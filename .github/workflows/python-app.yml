@@ -35,3 +35,7 @@ jobs:
       run: |
         cd example/testing/04_integration_testing
         pytest -v
+    - name: Run Python
+      run: |
+        cd example/testing/04_integration_testing
+        python -c "import tempfile, pathlib; from app import create_app; d = pathlib.Path(tempfile.mkdtemp()); c = create_app(d/'t.db', d/'t.json').test_client(); print('Status:', c.post('/tasks', json={'title': 'CI'}).status_code)"
